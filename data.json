@@ -1,12 +1,12 @@
 {
-  "discharge_mw": 12,
-  "charge_mw": 2385,
-  "net_mw": -2373,
-  "timestamp": "2026-12-13 03:10:00-0600",
+  "discharge_mw": 95,
+  "charge_mw": 2163,
+  "net_mw": -2069,
+  "timestamp": "2026-12-13 03:15:00-0600",
   "status": "live",
   "source": "ERCOT ESR Dashboard (live)",
-  "fetched_utc": "2026-12-13T09:14:09.076796+00:00",
-  "estimated_soc": 37,
+  "fetched_utc": "2026-12-13T09:19:22.212964+00:00",
+  "estimated_soc": 36,
   "history_soc": 33,
   "hourly_soc": {
     "0": 10,
@@ -46,14 +46,14 @@
     "17": 5231,
     "18": 5181,
     "19": 3576,
-    "20": 2255,
+    "20": 2256,
     "21": 1031,
     "22": -14,
     "23": -910,
     "0": -1088,
     "1": -1847,
-    "2": -1995,
-    "3": -1688,
+    "2": -1994,
+    "3": -1681,
     "4": -898,
     "5": 189,
     "6": 2491,
@@ -63,5 +63,5 @@
   "history_pts": 2820,
   "history_days": 9.8,
   "current_hour_cdt": 4,
-  "rate_adjustment": 4
+  "rate_adjustment": 3
 }
